@@ -1,0 +1,46 @@
+.parent{
+    border: 3px solid black;
+    width: 500px;
+    height: 600px;
+    display: grid;
+    /* width quantity */
+    /* grid-template-columns:100px 200px 50px;   */
+    /* grid-template-columns: 2fr 1fr 1fr 1fr 1fr; */
+   grid-template-columns: repeat(3,100px);
+     /* grid-template-rows:auto 300px; */
+     grid-template-rows:200px 300px;
+     /* justify-content:space-evenly; */
+     /* align-content:space-between; */
+     /* justify-items: center;
+     align-items: center; */
+     /* gap: 10px; */
+
+}
+
+/* .item{
+    background-color: rebeccapurple;
+    
+}
+
+.item-5{
+   justify-self: center;
+   align-self: center;
+} */
+
+
+/* __________________________________________card */
+*{
+    background-color: aliceblue;
+    color: black;
+}
+.myclass{
+    /* background-color: aquamarine; */
+    
+}
+.ITEM{
+    /* background-color: goldenrod; */
+}
+.rounded-circle{
+ background-color: gray;
+}
+
